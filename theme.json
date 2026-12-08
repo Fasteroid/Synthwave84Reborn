@@ -7462,7 +7462,7 @@
 			"Entries": {
 				"AccentFillDefault": {
 					"BackgroundType": 1,
-					"Background": "#FF1F212B",
+					"Background": "#FF454545",
 					"ForegroundType": 0
 				},
 				"AccentFillSecondary": {
@@ -7497,7 +7497,7 @@
 				},
 				"AccentTextFillTertiary": {
 					"BackgroundType": 1,
-					"Background": "#FF1F212B",
+					"Background": "#FF454545",
 					"ForegroundType": 0
 				},
 				"AccentFillSelectedTextBackground": {

@@ -18,9 +18,6 @@
   <Dependencies>
     <Dependency Id="Microsoft.Framework.NDP" DisplayName="Microsoft .NET Framework" Version="[4.5,)" />
   </Dependencies>
-  <Assets>
-    <Asset Type="Microsoft.VisualStudio.VsPackage" Path="Synthwave84 Reborn.jsonc\Synthwave84 Reborn.pkgdef" />
-  </Assets>
   <Prerequisites>
     <Prerequisite Id="Microsoft.VisualStudio.Component.CoreEditor" DisplayName="Visual Studio core editor" Version="[17.0,18.0)" />
   </Prerequisites>

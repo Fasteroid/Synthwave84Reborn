@@ -11,11 +11,13 @@ I hope this is useful for someone other than just me!
 ### Patch Logs
 
 - 1.1 - Extension methods finally have proper colors again.
-    - Thanks to [rcrxy](https://github.com/microsoft/theme-converter-for-vs/pull/176) for patching microslop's theme converter.
+  - Thanks to [rcrxy](https://github.com/microsoft/theme-converter-for-vs/pull/176) for patching microslop's theme converter.
 
-- 1.2  - Adds VS2026 support.
+- 1.2 - Adds VS2026 support.
   - Thanks to [SemicolonSlinger](https://github.com/SemicolonSlinger/theme-converter-for-vs) for forking microslop's theme converter to add new token mappings.
   - Thanks to [IridiumIO](https://github.com/IridiumIO/VS-Theme-Editor) for designing a pkgdef theme editor, which proved important during troubleshooting.
+
+- 1.2.1 - Fixes a few incorrectly-set accent fills
 
 <hr/>
 

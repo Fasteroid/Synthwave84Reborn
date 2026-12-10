@@ -1,6 +1,6 @@
 <PackageManifest Version="2.0.0" xmlns="http://schemas.microsoft.com/developer/vsx-schema/2011">
   <Metadata>
-    <Identity Id="Synthwave84Reborn.d6048781-2211-4d0b-ba55-dea772b78a96" Version="1.2.0" Language="en-US" Publisher="Fasteroid" />
+    <Identity Id="Synthwave84Reborn.d6048781-2211-4d0b-ba55-dea772b78a96" Version="1.2.1" Language="en-US" Publisher="Fasteroid" />
     <DisplayName>Synthwave '84 Reborn</DisplayName>
     <Description xml:space="preserve">A port of Synthwave '86 by Robb Owens</Description>
   </Metadata>

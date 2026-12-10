@@ -2,7 +2,8 @@
 
 A port of [Robb Owen's Synthwave '84 vscode theme](https://marketplace.visualstudio.com/items?itemName=RobbOwen.synthwave-vscode), now for Visual Studio 2026!
 
-This port is likely obsolete now, as [stillgbx's port](https://github.com/stillgbx/synthwave-vs) was recently updated to include the base (non-glowing) colors as a togglable option.&nbsp; There may be minor differences between our ports, so I'm still keeping this repo up.
+If you want neon dreams (and blurry text), you can try [stillgbx's vibecoded port](https://github.com/stillgbx/synthwave-vs).  
+Its colors differ a little from this one since they weren't mapped with the same theme converter.
 
 The VSIX installs this theme as "Synthwave '84 Reborn", and can be found under `Tools > Themes`
 
